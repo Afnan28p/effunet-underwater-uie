@@ -1,0 +1,6 @@
+kolom,val_i,file,jenis,SSIM7_rata2_Adam
+1,0,n01917289_5319.jpg,tipikal,0.8778679966926575
+2,1,im_f1026_.jpg,tipikal,0.8166428605715433
+3,2,n02606052_17412.jpg,tipikal,0.8971801002820333
+4,802,n02607072_1691.jpg,failure (SSIM Adam terendah),0.5307223399480184
+5,905,n02607072_3268.jpg,failure (SSIM Adam terendah),0.5626043876012167

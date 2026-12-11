@@ -1,0 +1,201 @@
+{
+  "lingkungan": {
+    "python": "3.13.18",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "timm": "1.0.31",
+    "scikit-image": "0.25.2",
+    "opencv": "4.14.0",
+    "numpy": "2.4.6",
+    "gpu": "NVIDIA L4",
+    "pytorch_msssim": "?",
+    "lpips": "?",
+    "imagehash": "4.3.2",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3"
+  },
+  "pretrained_cfg_model_biasa": {
+    "hf_hub_id": "timm/tf_efficientnetv2_s.in1k",
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "input_size": [
+      3,
+      300,
+      300
+    ],
+    "interpolation": "bicubic",
+    "crop_pct": 1.0
+  },
+  "pretrained_cfg_features_only": {
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "mean_std_yang_dipakai_kode": {
+    "mean": [
+      0.5,
+      0.5,
+      0.5
+    ],
+    "std": [
+      0.5,
+      0.5,
+      0.5
+    ]
+  },
+  "normalisasi_cocok": true,
+  "fitur_channels": [
+    24,
+    48,
+    64,
+    160,
+    256
+  ],
+  "resolusi_asli_EUVP": {
+    "Paired/underwater_imagenet/trainA": {
+      "jumlah_file": 3700,
+      "ukuran (W x H): jumlah": {
+        "256x256": 3700
+      }
+    },
+    "Paired/underwater_imagenet/trainB": {
+      "jumlah_file": 3700,
+      "ukuran (W x H): jumlah": {
+        "256x256": 3700
+      }
+    },
+    "Paired/underwater_scenes/trainA": {
+      "jumlah_file": 2185,
+      "ukuran (W x H): jumlah": {
+        "320x240": 2185
+      }
+    },
+    "Paired/underwater_scenes/trainB": {
+      "jumlah_file": 2185,
+      "ukuran (W x H): jumlah": {
+        "320x240": 2185
+      }
+    },
+    "Unpaired/trainA": {
+      "jumlah_file": 3205,
+      "ukuran (W x H): jumlah": {
+        "320x240": 2206,
+        "256x256": 284,
+        "960x540": 212,
+        "500x375": 148,
+        "800x600": 109,
+        "500x333": 27,
+        "480x448": 23,
+        "1600x1200": 14,
+        "640x480": 13,
+        "375x500": 10
+      }
+    },
+    "Unpaired/trainB": {
+      "jumlah_file": 3140,
+      "ukuran (W x H): jumlah": {
+        "320x240": 1524,
+        "640x480": 1378,
+        "960x540": 218,
+        "640x360": 11,
+        "800x600": 6,
+        "480x448": 3
+      }
+    }
+  },
+  "split": {
+    "total_pasangan": 5885,
+    "latih": 4708,
+    "validasi": 1177,
+    "5_indeks_validasi_pertama": [
+      2217,
+      3716,
+      2472,
+      5455,
+      1526
+    ],
+    "5_file_validasi_pertama": [
+      "n01917289_5319.jpg",
+      "im_f1026_.jpg",
+      "n02606052_17412.jpg",
+      "im_u210_.jpg",
+      "n01914609_9208.jpg"
+    ]
+  },
+  "EUVP_test_samples": {
+    "folder": "/content/EUVP_dataset/EUVP/test_samples",
+    "subfolder": {
+      "GTr": {
+        "jumlah_file": 515,
+        "ukuran (W x H): jumlah": {
+          "256x256": 515
+        }
+      },
+      "Inp": {
+        "jumlah_file": 515,
+        "ukuran (W x H): jumlah": {
+          "256x256": 515
+        }
+      }
+    },
+    "jumlah_pasangan_nama_sama": 515
+  },
+  "UIEB_RAW": {
+    "jumlah_file": 890,
+    "ukuran (W x H): jumlah": {
+      "640x480": 163,
+      "1280x720": 105,
+      "500x375": 62,
+      "500x333": 40,
+      "1800x1295": 23,
+      "1800x1350": 16,
+      "275x183": 13,
+      "828x415": 13,
+      "640x360": 12,
+      "828x621": 12
+    }
+  },
+  "UIEB_REF": {
+    "jumlah_file": 890,
+    "ukuran (W x H): jumlah": {
+      "640x480": 163,
+      "1280x720": 105,
+      "500x375": 62,
+      "500x333": 40,
+      "1800x1295": 23,
+      "1800x1350": 16,
+      "275x183": 13,
+      "828x415": 13,
+      "640x360": 12,
+      "828x621": 12
+    }
+  },
+  "UIEB_CHAL": {
+    "jumlah_file": 60,
+    "ukuran (W x H): jumlah": {
+      "1280x720": 47,
+      "640x360": 6,
+      "854x480": 3,
+      "2000x1124": 1,
+      "259x194": 1,
+      "853x640": 1,
+      "1200x850": 1
+    }
+  },
+  "UIEB_pasangan_nama_sama": 890
+}

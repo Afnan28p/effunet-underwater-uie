@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.zip
+*.rar
+data/
+EUVP_dataset/
+UIEB/
+checkpoints*/

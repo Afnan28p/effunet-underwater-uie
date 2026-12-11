@@ -1,0 +1,14 @@
+torch>=2.4
+torchvision
+timm==1.0.31
+pytorch-msssim==1.0.0
+scikit-image==0.25.2
+lpips
+imagehash
+opencv-python
+numpy
+pandas
+scipy
+matplotlib
+tabulate
+pillow
